@@ -479,7 +479,6 @@ pytest tests/test_database.py -v
 
 ```
 smart-attendance/
-├── CLAUDE.md                          # Project documentation (instructions)
 ├── README.md                          # Project overview and quick start
 ├── requirements.txt                   # Python dependencies
 ├── docker-compose.yml                 # Multi-container deployment
