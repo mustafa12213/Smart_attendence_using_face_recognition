@@ -57,6 +57,15 @@ logs/
 *.sqlite
 *.sqlite3
 
+# Generated runtime data
+data/attendance_log.csv
+data/headless_attendance.csv
+data/enrollments.json
+
+# Backups and duplicates
+*.zip
+"src/core/Smart attendence by face recognition/"
+
 # Data
 data/raw/
 data/enrolled/*/
