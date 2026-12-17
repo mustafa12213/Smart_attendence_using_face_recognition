@@ -1,0 +1,117 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Data
+data/raw/
+data/enrolled/*/
+data/test_known/*/
+data/test_unknown/*/
+!data/enrolled/.gitkeep
+!data/test_known/.gitkeep
+!data/test_unknown/.gitkeep
+
+# Embeddings
+embeddings/
+embeddings_*/
+*.npz
+
+# Results
+results/*.csv
+results/*.png
+results/*.json
+
+# Model cache
+~/.cache/torch/
+~/.insightface/
+
+# Uploads
+uploads/
+
+# Docker
+.docker/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Type checking
+.mypy_cache/
+*.pyc
+
+# Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+web/*.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.temp
